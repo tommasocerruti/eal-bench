@@ -31,6 +31,8 @@ To use EAL in your research, see the [usage guide](USAGE.md) for installation, e
 
 For the studies added in paper v2, see the [extensions overview](docs/extensions.md).
 
+The [Apache License 2.0](LICENSE) covers the EAL-Bench code and original benchmark materials, including cases, prompts, annotations, and datasets.
+
 ## Citation
 
 If you use EAL-Bench in your research, or if it's closely related to your work, please cite the accompanying paper:
